@@ -4,4 +4,6 @@ Like every API I have enjoyed there is are issues and things I plain don't like.
 
 Some more specific codes would be nice.
 
+* Characters in comic array is often empty. Even when the it's an Iron Man comic the characters in the comic array is often empty. It appears this data is sporadically added to the database?
+
 
