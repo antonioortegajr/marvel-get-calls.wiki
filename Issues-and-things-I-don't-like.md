@@ -11,7 +11,7 @@ Invalid value passed to filter.
 Some more specific codes would be nice.
 
 
-* **Characters in comic array is often empty.** Even when the it's an Iron Man comic the characters in the comic array is often empty. Example from a Spider-Man return:
+* **Characters in comic array is often empty.** Even when the it's an Iron Man comic the characters in the comic array is often empty. It appears this data is sporadically added to the database? Example from a Spider-Man return:
  "characters": {
           "available": 0,
           "collectionURI": "http://gateway.marvel.com/v1/public/comics/52184/characters",
@@ -19,6 +19,6 @@ Some more specific codes would be nice.
           "returned": 0
         }
 
-It appears this data is sporadically added to the database?
+
 
 
